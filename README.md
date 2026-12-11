@@ -110,13 +110,13 @@ log loss and Brier score.
 
 The historical holdout provides a useful comparison, but it does not show
 how well the model performs on a later season. To examine this, I applied
-the fitted model to [EVALUATION SEASON] without retraining and compared
-its predictions with MoneyPuck on the same [SHOT COUNT] shots.
+the fitted model to 2025 without retraining and compared
+its predictions with MoneyPuck on the same 119,264 shots.
 
 | Model | ROC-AUC | Average precision | Log loss | Brier score |
 |---|---:|---:|---:|---:|
-| XGBoost | [VALUE] | [VALUE] | [VALUE] | [VALUE] |
-| MoneyPuck | [VALUE] | [VALUE] | [VALUE] | [VALUE] |
+| XGBoost | 0.81448 | 0.37181 | 0.20238 | 0.05478 |
+| MoneyPuck | 0.77635 | 0.27102 | 0.22214 | 0.06014 |
 
 These results describe performance on the evaluated shots. I have not yet
 estimated confidence intervals for the differences between the models.
