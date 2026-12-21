@@ -139,7 +139,7 @@ is far more modest than when time left is zero (log-loss difference per shot of 
 ### Future-Season Evaluation
 
 The test set holdout provides a useful comparison, but it does not show
-how well the model performs on a later seal son. To examine this, I applied
+how well the model performs on a later season. To examine this, I applied
 the fitted model to 2025 without retraining and compared
 its predictions with MoneyPuck on the same shots.
 
