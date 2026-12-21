@@ -61,8 +61,7 @@ advantage and skater situation features aren't adjusted in the same way, meaning
 about half  of goals scored on the power play appear to happen when there is no penalty
 clock and the defending team has fewer players on the ice.
 
-[[ADD IMAGE HERE]]
-
+<img width="700" height="600" alt="zerotimediff" src="https://github.com/user-attachments/assets/5b0796a7-e78f-4f8c-a662-c2859fc96968" />
 
 ## EDA
 
