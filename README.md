@@ -56,9 +56,9 @@ have access to. The features related to penalty time (`powerplaylength`, `penalt
 or `skatersituation` result in the model being able to predict with artifically high
 accuracy when a goal is scored on the power play. This is because when a team scores
 on a typical 5-on-4 power play resulting from a two-minute minor penalty, the penalty ends,
-which results in both the length and remaining time being set to zero. However, the man
+which appears to cause both the length and remaining time being set to zero. However, the man
 advantage and skater situation features aren't adjusted in the same way, meaning that
-about half  of goals scored on the power play appear to happen when there is no penalty
+about half of goals scored on the power play appear to happen when there is no penalty
 clock and the defending team has fewer players on the ice.
 
 <img width="700" height="600" alt="zerotimediff" src="https://github.com/user-attachments/assets/5b0796a7-e78f-4f8c-a662-c2859fc96968" />
@@ -123,7 +123,7 @@ set, I compared LightGBM with MoneyPuck's predictions for the same shots.
 
 This comparison included 168,923 shots. LightGBM scored worse on all four metrics across those shots. 
 However, 5-on-4 shots where the recorded power-play time left is zero, under 1% of the test set, 
-account for 117.8% of the log-loss difference. On those shots, 67% were goals; MoneyPuck's predictions 
+account for 117.8% of the log-loss difference. On those shots, 67.2% were goals; MoneyPuck's predictions 
 averaged 0.47, compared with 0.12 for LightGBM. Below are the results for 5-on-5 shots in the test set:
 
 
